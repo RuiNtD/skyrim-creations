@@ -1,0 +1,391 @@
+- title: A Backdoor to the Past - Ruins of the Ayleids
+  id: 04a2bf48-1029-46a6-9444-cd78ace7210f
+  master: abackdoortothepast.esl
+
+- title: A Castle of Chaos - Lakvan’s Stronghold
+  id: 5878a600-e96d-4068-8326-80d975101321
+  master: acastleofchaos.esl
+
+- title: A Classic Jail Experience
+  id: 7d9db2c2-e7a4-4933-93bb-5d722b32fb47
+  master: classicjailtime.esl
+
+- title: A Fortress of Ice
+  id: 4c969edc-31af-4c5f-a3e2-224f03bbb05d
+  master: fortressofice.esl
+
+- title: A Monstrrous Dragons Retexture
+  id: f380f7dd-20a3-47fc-a8a7-102a9d69826e
+  master: monstrrous dragons.esl
+
+- title: A Tale of Blood and Snow
+  id: 4e3bf6f3-8632-4f5d-8094-fbb245b3d22a
+  master: dv01vampireclanwar.esm
+
+- title: Aberrations of the Dwemer
+  id: 53a32758-e2fe-4bf4-91f6-84f920ef3658
+  master: aberrationsofthedwemer.esp
+
+- title: Abyss - The Lost Levels
+  id: e54d73bd-84fa-47b0-93e6-7a7ed6829395
+  master: theabyssll.esp
+
+- title: Adventure Pack
+  id: ca71e5f1-9e18-425e-96f7-ba52268d2b20
+  master: easierridersadventurepack.esm
+
+- title: Aetherforged Gigamaul
+  id: ce85cabc-6ea5-400a-9d5a-8d50854ba6f3
+  master: gigamaul.esp
+
+- title: Albion Armor • Outpost Edition
+  id: fdbd6769-1340-40c2-a0a3-8a65f36da629
+  master: ccbgsssexxxalbionarmor.esp
+
+- title: Aldmeri Anti-mage
+  id: a84ccd2a-187f-44bc-b18e-375a5fb5b835
+  master: ccrs001.esl
+
+- title: Ancient Civilization Armory Collection
+  id: 2de5a7b1-d44d-4c1b-b89e-1f35dcacfe66
+  master: gildancientcivfull.esp
+
+- title: ANCIENT COLDHARBOUR ARMOR
+  id: b700547b-7b98-4cb3-b7e5-4c02118e1dfe
+  master: ccbgsssexxxdaedralordarmor.esp
+
+- title: Ancient Dawnguard Armor
+  id: c89711c6-1bc0-440b-bb7c-bd29d8f98309
+  master: dawnguardknight.esp
+
+- title: Animated Weapon Series - Mehrunes Razor
+  id: 157e3cf3-336d-4c4d-85d0-d86778e653ae
+  master: animatedweapon-mehrunes' razor.esl
+
+- title: Anise’s Cabin - Claim a New Home
+  id: 3a405a07-58f4-4841-9067-4da826ffb8b9
+  master: anisecabinplayerhome.esl
+
+- title: Archer’s Armaments
+  id: 16724a3f-7bbb-4085-b8a3-0fee7a4c4a00
+  master: archersarmaments.esl
+
+- title: Arquebus
+  id: 079feba6-1d7f-4774-ab9b-5cee95927cad
+  master: msjm01_arquebus.esp
+
+- title: Atmoran Shields
+  id: cbd0dc83-c170-4719-a07a-3b8a02c86773
+  master: atmoranshields.esl
+
+- title: Bards College Expansion
+  id: d9436fab-12d5-4bcf-a8a1-c359d6a200ea
+  master: kinggathcreations_bard.esm
+
+- title: Black Glass
+  id: 987530dd-5ea6-454c-8178-58078def1170
+  master: black glass.esl
+
+- title: Blood Glass
+  id: 7a33134a-84b7-492d-87ca-b8ec55795d2f
+  master: blood glass.esp
+
+- title: Bloodlust - Elven Armor & Weapons
+  id: 731c9a2e-ff5b-4135-8d2e-975dc5df920e
+  master: elvenblood armorweapons.esp
+
+- title: Bounties of the North
+  id: f6226d5c-ec06-4105-b180-36ce6e4cf5d7
+  master: bounties of the north.esp
+
+- title: Bthar Caverns
+  id: 7db06680-69e5-43d8-a94f-dabd8de70787
+  master: bthar caverns.esl
+
+- title: Bzalths Workshop
+  id: e0eabeef-6698-4de4-844b-a084558da959
+  master: otm03_bzalthworkshop.esm
+
+- title: Capital Vaults
+  id: 4504d1e4-6316-4ace-a6d6-5f97b810bed5
+  master: capitalvaults.esp
+
+- title: Carnation of Charm
+  id: d57c0e8a-9b9f-4370-8fa8-6dc3b1365d79
+  master: vclspcxbsse001_advcharmstaff.esm
+
+- title: Cathedral - 3D Maple Vine
+  id: 5a746884-ad13-4941-9ae8-b284ac852da9
+  master: cathedral - 3d maple vine.esp
+
+- title: Classic Dialogue Menu
+  id: 582d772e-b386-4278-9ec2-277894445254
+  master: ftadialoguemenu.esp
+
+- title: Coven of Crones
+  id: ccbe2c79-9749-41b1-97e0-1097e087d593
+  master: cronemod.esm
+
+- title: Covenant of the Oathblades
+  id: a4eaae0f-e892-498e-b4bd-43abfeae3eb7
+  master: covenantoftheoathblades.esp
+
+- title: Custom-Voiced Follower - Millicent Pure-Blade (Childhood Sweetheart)
+  id: 1e763c3e-d5fe-48eb-94ca-d499fdde19ae
+  master: millicent.esp
+
+- title: Cyrodiilic Milestone Messages
+  id: cafe4bb9-b216-4a47-8dec-42ee19e14821
+  master: livskillmessages.esl
+
+- title: "Dark and Light: Paladin Pack"
+  id: 8ec16e5e-f980-41af-85e6-449d31f0e643
+  master: gilddarkandlight.esp
+
+- title: Dark Brotherhood · VOIDSTALKER · Armors · Weapons
+  id: 766cce5a-6979-4bed-b0ae-fd689d69873f
+  master: ccbgssse000voidstalker.esp
+
+- title: Dragonborn DLC Clothing Remastered
+  id: 046d8b92-104b-4662-965d-29c8723e2f0f
+  master: monstrrsolstheimclothing.esp
+
+- title: Dragonslayer - Quest and Fight Expansion
+  id: e85dd230-6035-45ce-a729-af3b3de13bde
+  master: js_dragonslayer_expansion.esp
+
+- title: DrJacopo's 3D Reach Shrubs
+  id: b10b46fb-a0be-4647-8769-02b4c1b4109c
+  master: drjacopo's - 3d reach shrubs.esl
+
+- title: DrJacopo's 3D Yellow Shrubs
+  id: 0421ee7a-8e17-4686-a001-ff6fde611512
+  master: drjacopo's 3d yellow shrub.esl
+
+- title: DrJacopo`s 3D Autumn Ferns
+  id: 36f7341a-66ec-48c8-924e-fcb6a252aad5
+  master: drjacopo's - 3d autumn ferns.esp
+
+- title: "DrJacopo`s 3D Clovers, Alliaria, and Cornus"
+  id: 755b771d-c375-4ca0-924f-5e0a950ea33f
+  master: drjacopo's 3d clovers alliaria and cornus.esp
+
+- title: DrJacopo`s 3D Deathbell
+  id: 79720651-626b-4a4b-b93e-376cff9adfd8
+  master: drjacopo's - 3d deathbell.esl
+
+- title: DrJacopo`s 3D Juniper
+  id: c6deb486-866f-454f-8de7-29bf9a273dd8
+  master: drjacopo's - 3d juniper.esl
+
+- title: DrJacopo`s 3D Lavender
+  id: 8bb8ad08-e9f4-4f01-962e-1d644b08160a
+  master: dr jacopo's - 3d lavender.esl
+
+- title: DrJacopo`s 3D Plants - Volume I
+  id: 33174bc9-4c73-4528-83a3-08d3244e264e
+  master: drjacopo's 3d plants - volume i.esl
+
+- title: DrJacopo`s 3D Reach Moss and Ivy
+  id: 08869b62-040d-4f2a-b356-aa5e3b07571d
+  master: drjacopo's - 3d reach moss and ivy.esp
+
+- title: DrJacopo`s 3D Sword Ferns and Fiddleheads
+  id: afb6cdef-1aff-46b1-895c-8f86f225f5bc
+  master: drjacopo's - 3d sword ferns.esl
+
+- title: East Empire Expansion
+  id: 464c52a8-bb38-42e7-84d2-41734286769d
+  master: kinggathcreations_eastempirecompany.esp
+
+- title: Echoes of the Vale
+  id: 8cd2c3c4-5464-4d1b-bdc2-77560a3dc296
+  master: echoesofthevale.esp
+
+- title: Elsweyr Cabinets of Curiosities
+  id: 171e3b61-891a-4a13-94c1-6445ed8ebfb0
+  master: risaadscoc.esl
+
+- title: "Elven, Glass and Blood Glass Weapons - Remastered"
+  id: 0874a661-dacb-492d-af0e-7ff0cc6b0d8b
+  master: blood glass weapons.esp
+
+- title: "Esoteric Knowledge: Gifts of Hermaeus Mora"
+  id: d775bd4d-8e44-4fb6-bbcc-66dedc7c6e6b
+  master: s360_blackbookperkpoints.esp
+
+- title: "Fallen Heroes: Death Knight Pack"
+  id: 3cf0306a-77e7-4ec8-9bdb-5b3fa99b5f6c
+  master: gilddeathknight.esp
+
+- title: "Fire and Mead: An Innkeeper`s Quest"
+  id: 3a2e339a-01dc-48c3-94e2-2f4cf7094c97
+  master: sd02innkeeper.esp
+
+- title: Forgotten Armory Collection
+  id: 93fb5c7c-487a-4de0-9756-b53361ce0e31
+  master: gildforgottenarmorycollection.esp
+
+- title: Goðligr Steinar Afls - Divine Stones of Power
+  id: dd78738c-4b69-4f9a-b46b-b38c558b024a
+  master: s360_stoneperkpoints.esp
+
+- title: "Hidden Forces: Inquisitor Pack"
+  id: 46be4be0-2a73-4c64-8f2f-6027be421cde
+  master: gildinquisitor.esp
+
+- title: "Hlaalu Treasures: Seize Your Fortune"
+  id: 3401a95f-043d-4b65-9046-d3dd3dc846a1
+  master: hlaalutreasures.esp
+
+- title: Katja The Thief
+  id: 36829989-f7ba-411a-be3b-393a2ad7781b
+  master: unockatja.esl
+
+- title: Laylana - A Companion Creation
+  id: 4f5ca59a-4842-484b-9ecb-cdcb8ee937e9
+  master: laylana.esl
+
+- title: "Legendary Dungeons: Dwarven Delves"
+  id: cd6833cf-9f7c-4816-8167-405fdfc0da3e
+  master: legendarydungeons-dwemer.esp
+
+- title: "Legendary Dungeons: Nordic Secrets"
+  id: 7aaeae36-370d-4609-8726-cb8aafe39cbb
+  master: legendarydungeons-nordic.esm
+
+- title: Light Armor - Remastered and Expanded
+  id: fa8999a1-9a2a-499e-b11c-8dd9af7ceeb7
+  master: monstrrous light armor.esp
+
+- title: Listener’s Initiates
+  id: 0d76d424-9ca7-40b7-82b8-b0846aa487ae
+  master: listener's initiates.esl
+
+- title: Longtooth Lair - Vampire home
+  id: fcb52de1-6a79-41bd-bff9-ddd9b1d0bd1d
+  master: ceejsse004_lair.esp
+
+- title: Magenit - Genesis
+  id: 882067d8-9be3-4295-a499-141898ed5189
+  master: mgnt_launchself.esl
+
+- title: Magenit - Somber Tune
+  id: 8c65de4d-af85-4494-bf45-6a621115e84e
+  master: magenits_blissless.esp
+
+- title: Messages in Bottles
+  id: 0da9b32a-97f8-469a-a785-39cfa3d971e4
+  master: messagesinbottles.esl
+
+- title: Morning Stars
+  id: 3de455d0-47bf-4d53-98f3-dd9723b93b2e
+  master: morningstars_muoviori.esl
+
+- title: Morthal
+  id: 9fc77c00-9762-4e5e-8a9f-a6e8bd18d0c8
+  master: morthal.esp
+
+- title: Mysteries of Cloudreach Barrow
+  id: 39cc05e5-3f7d-45a3-96d7-5ef2765e1986
+  master: rg439cloudreachbarrow.esp
+
+- title: Northern Woods Tree House
+  id: b5380089-7f8a-44a8-a4e1-c17eff4f0dc1
+  master: bmarnorthernwoodstreehouse.esp
+
+- title: Rivershadow Retreat - Claim Narfi’s house
+  id: ec9b3e43-8b38-4dc8-bcd7-92396259db9e
+  master: narfisplayerhome.esl
+
+- title: RZ Armaments Pack 1
+  id: 9b9d923d-3778-4608-9452-ed0182d99421
+  master: rzarmamentspack1.esp
+
+- title: Scroll Craft
+  id: a3bde83c-283d-4c90-9b50-33d5e5236563
+  master: scrolls.esp
+
+- title: Secrets of Rkund
+  id: ded801d6-8024-466b-8c97-4ddbf1c5ceef
+  master: rg439rkund.esp
+
+- title: Seeking out Scarlet - A Quest
+  id: cbc939fa-5e9b-4bff-b4be-2dd3485d2365
+  master: sosvc02quest.esl
+
+- title: Shadetree Lodge
+  id: 2e034247-ce42-4368-b9b0-55cf6b822560
+  master: ceejsse001_lodge.esp
+
+- title: Silent Moons Weapons
+  id: 2a7a1e7c-b060-4dfd-8bc4-3b381fd0a6b2
+  master: maar01_silentmoonsweapons.esp
+
+- title: Southpine Forge
+  id: 7114d4d7-fe61-4063-8e11-ea508c6bad47
+  master: crafting jobs.esp
+
+- title: Spelltome Craft
+  id: 37aad21f-b259-4fac-b903-7a463dea7e10
+  master: spelltomecrafting.esl
+
+- title: Survival Settings
+  id: 84507938-0179-409a-9e8d-de50703cef5a
+  master: survivalsettings.esp
+
+- title: Sword of Spirit - A Quest
+  id: 1436771c-84c2-4150-aec8-daeeec859e8b
+  master: sosvcquest.esl
+
+- title: Tel Mithryn Residence
+  id: b0e1a5d8-8495-47e8-b8a9-30846fc9e864
+  master: vcfl001_telmithrynhome.esl
+
+- title: The End
+  id: d92df070-90e8-45ab-a545-4948b8da8f5c
+  master: asetheend.esl
+
+- title: The Hidden - Quests and A Dungeon
+  id: a2c3dbef-ceae-49b8-bf56-04f688758a82
+  master: thehidden.esp
+
+- title: The Lost Doomstone
+  id: 5d6affa8-7dfe-41f2-a36e-cd65d699f9fa
+  master: doomstone.esp
+
+- title: The Magic of Madness
+  id: f92a0feb-5923-46c3-9a8f-f523e7cbf467
+  master: vclssse004_shiveringislesmagic.esm
+
+- title: Thief Hideouts
+  id: adec776c-9f0a-4c0b-8a57-14da3bde0b7c
+  master: ceejsse001_hideouts.esl
+
+- title: Truth in Legends
+  id: e4dd9784-2dd5-41c1-8007-53248cd09dcd
+  master: msjm02_thunder.esm
+
+- title: Vampire Extension Framework
+  id: c4fe33d5-0e7c-47fb-aa75-248c6d5bfb09
+  master: vampire extension framework.esp
+
+- title: Vvardenfell Arrows and Bolts Pack
+  id: 89974f85-7010-4493-b7e8-c2ce87770346
+  master: vclssse003_vvardenfellarrows.esl
+
+- title: Winterfrost Plus Edition
+  id: 891c37f2-4a63-45bf-a0c4-8eee3ae48d7a
+  master: cbgs_tdowwinterfrost.esp
+
+- title: "Winterledge Manor, Coastal Player Home"
+  id: f138fe64-f959-402c-a821-1d8d3edc7ffd
+  master: vclssse002_cozyhome.esm
+
+- title: Witches Festival
+  id: 9f183373-aa72-4062-abf3-b75f85048735
+  master: witchesfestival.esp
+
+- title: Yorgrim Hall
+  id: 1c561f07-c209-4f7f-9e78-c263491dc91a
+  master: byohyorgrimhall.esp

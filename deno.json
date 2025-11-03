@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "default": {
+      "read": ["lists"],
+      "write": ["lists"],
+      "net": ["api.bethesda.net"]
+    }
+  },
+  "tasks": {
+    "update": "deno run -P scripts/update.ts",
+    "showHas": "deno run -P scripts/showHas.ts",
+    "toMasterlist": "deno run -P scripts/toMasterlist.ts"
+  },
+  "imports": {
+    "@david/dax": "jsr:@david/dax@^0.43.2",
+    "@ruintd/permissions": "jsr:@ruintd/permissions@^0.1.1",
+    "@std/assert": "jsr:@std/assert@^1.0.15",
+    "@std/cli": "jsr:@std/cli@^1.0.23",
+    "@std/html": "jsr:@std/html@^1.0.5",
+    "@std/yaml": "jsr:@std/yaml@^1.0.10",
+    "chalk": "npm:chalk@^5.6.2",
+    "clipboardy": "npm:clipboardy@^5.0.0",
+    "zod": "npm:zod@^4.1.12"
+  }
+}

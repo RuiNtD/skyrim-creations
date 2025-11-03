@@ -1,0 +1,295 @@
+- title: Adventurer's Backpack
+  id: 8073554a-24c9-4419-9a1f-f4c78f324e26
+  master: ccfsvsse001-backpacks.esl
+
+- title: Alternative Armors - Daedric Mail
+  id: 7e3cef76-97a0-40ec-88ce-2dd971a1cf57
+  master: ccbgssse051-ba_daedricmail.esl
+
+- title: Alternative Armors - Daedric Plate
+  id: cefadfd6-13e2-419e-a5aa-8216805e7929
+  master: ccbgssse050-ba_daedric.esl
+
+- title: Alternative Armors - Dragon Plate
+  id: d4f7c5bc-a653-4ee0-83de-87fabab0e22f
+  master: ccbgssse059-ba_dragonplate.esl
+
+- title: Alternative Armors - Dragonscale
+  id: 4199ff99-fb53-4fa6-9fae-dc9dd73b9864
+  master: ccbgssse060-ba_dragonscale.esl
+
+- title: Alternative Armors - Dwarven Mail
+  id: 54ce25c0-a150-4c34-a0ed-8bc6941015d2
+  master: ccbgssse062-ba_dwarvenmail.esl
+
+- title: Alternative Armors - Dwarven Plate
+  id: 77364928-82ba-42d5-ad1d-3ce32fa67cc9
+  master: ccbgssse061-ba_dwarven.esl
+
+- title: Alternative Armors - Ebony Plate
+  id: c384928b-e2bf-49fc-967d-244387a19b1b
+  master: ccbgssse063-ba_ebony.esl
+
+- title: Alternative Armors - Elven Hunter
+  id: 0270ab24-72b2-4229-88f2-ed8171efeabd
+  master: ccbgssse064-ba_elven.esl
+
+- title: Alternative Armors - Iron
+  id: 66a43d09-caca-4160-8f11-b363e2ab56ad
+  master: ccbgssse052-ba_iron.esl
+
+- title: Alternative Armors - Leather
+  id: 1d9e1ce9-a58e-4fc9-8558-66c607ebbce9
+  master: ccbgssse053-ba_leather.esl
+
+- title: Alternative Armors - Orcish Plate
+  id: b0e189fa-56f4-4210-be64-30edb8a17a6c
+  master: ccbgssse054-ba_orcish.esl
+
+- title: Alternative Armors - Orcish Scaled
+  id: ebfcac77-6464-4c6b-b6e7-fc6e7d848578
+  master: ccbgssse055-ba_orcishscaled.esl
+
+- title: Alternative Armors - Silver
+  id: 14303a9a-4e97-4ebd-89aa-f021b1e640cf
+  master: ccbgssse056-ba_silver.esl
+
+- title: Alternative Armors - Stalhrim Fur
+  id: 218591df-1529-4565-87b7-c40976e41246
+  master: ccbgssse057-ba_stalhrim.esl
+
+- title: Alternative Armors - Steel Soldier
+  id: 375870cf-249d-4105-8ff2-9c1aa2a13d4b
+  master: ccbgssse058-ba_steel.esl
+
+- title: Arcane Accessories
+  id: f633f480-6225-4991-b8db-373e481aa199
+  master: ccbgssse014-spellpack01.esl
+
+- title: Arcane Archer Pack
+  id: f875a12f-1aff-45d5-938f-7e4ec055b52b
+  master: ccbgssse002-exoticarrows.esl
+
+- title: Arms of Chaos
+  id: 99282e97-242d-479d-a8fd-ec25883f41e8
+  master: ccpewsse002-armsofchaos.esl
+
+- title: Bittercup
+  id: c505bc9e-d7f1-4424-bba2-db3499cdbb5e
+  master: cckrtsse001_altar.esl
+
+- title: Bloodchill Manor
+  id: dda548ed-2df2-4d2e-9b41-f1d6a629138b
+  master: cceejsse005-cave.esm
+
+- title: Bone Wolf
+  id: 5bacb4d3-2cf6-4197-bf95-82228ed50b0c
+  master: ccbgssse036-petbwolf.esl
+
+- title: Bow of Shadows
+  id: ed3e7f1e-45c6-4dca-927f-ae48b6e7353a
+  master: ccbgssse038-bowofshadows.esl
+
+- title: Camping
+  id: c191f896-73fa-45a2-8f02-52277a3d349a
+  master: ccqdrsse002-firewood.esl
+
+- title: Chrysamere
+  id: 0aefa486-2533-4853-bbad-c614f36aa6d6
+  master: ccbgssse007-chrysamere.esl
+
+- title: Civil War Champions
+  id: f276bf0c-1e31-45f2-b695-43a0369ee718
+  master: ccffbsse001-imperialdragon.esl
+
+- title: Dawnfang & Duskfang
+  id: a12aacea-74b0-4260-9b63-dddc8f30ec79
+  master: ccbgssse013-dawnfang.esl
+
+- title: Dead Man's Dread
+  id: 523c729d-8fb0-4858-adcc-fa3ae811f9b1
+  master: ccbgssse031-advcyrus.esm
+
+- title: Divine Crusader
+  id: 2a053b51-208f-4f2a-8bbc-d1afb56b7fcc
+  master: ccmtysse001-knightsofthenine.esl
+
+- title: Dwarven Armored Mudcrab
+  id: c56cdea0-06d7-4f6e-bed2-11437e3cb2ca
+  master: ccbgssse010-petdwarvenarmoredmudcrab.esl
+
+- title: Elite Crossbows
+  id: 943c639d-9af1-4fc5-81bc-afa4a245382c
+  master: ccbgssse043-crosselv.esl
+
+- title: Expanded Crossbow Pack
+  id: 02d3cd0e-7703-4d60-a233-fc7c053ea661
+  master: ccffbsse002-crossbowpack.esl
+
+- title: Farming
+  id: 6e6062c2-1c8d-47b0-891e-ef1171cca870
+  master: ccvsvsse004-beafarmer.esl
+
+- title: Fearsome Fists
+  id: 15f5031f-c790-4417-a792-8044cd1b9bb5
+  master: cccbhsse001-gaunt.esl
+
+- title: Fishing
+  id: 581322c2-b00d-49b0-9225-229312b6c302
+  master: ccbgssse001-fish.esm
+
+- title: Forgotten Seasons
+  id: d0b30f99-ea45-44d2-ace8-595fbed10ca1
+  master: cctwbsse001-puzzledungeon.esm
+
+- title: Gallows Hall
+  id: 79204500-89bd-4d96-8bb5-292d531d46ce
+  master: ccrmssse001-necrohouse.esl
+
+- title: Ghosts of the Tribunal
+  id: 4f43523e-9e2a-45b6-9ce8-13c6153e079c
+  master: ccasvsse001-almsivi.esm
+
+- title: Goblins
+  id: fd1ce004-0e69-44a1-8b9b-45288c237cec
+  master: ccbgssse040-advobgobs.esl
+
+- title: Goldbrand
+  id: 88e73d94-4d0f-4efb-85aa-a2301881710c
+  master: ccbgssse005-goldbrand.esl
+
+- title: Headman's Cleaver
+  id: 4e0175ba-d7f1-41a8-b28e-f8160a44b0c4
+  master: ccbgssse068-bloodfall.esl
+
+- title: Hendraheim
+  id: a1f4eb54-6bfd-44b4-9e86-5d4c90b5fd33
+  master: cceejsse004-hall.esl
+
+- title: Horse Armor - Elven
+  id: b59350bf-aaad-49df-8b44-5a565e4ff44e
+  master: ccbgssse011-hrsarmrelvn.esl
+
+- title: Horse Armor - Steel
+  id: e6f290dd-c0ff-4ea7-adea-d681fb285973
+  master: ccbgssse012-hrsarmrstl.esl
+
+- title: Lord's Mail
+  id: d9d51a42-d25e-453b-98c1-cb7121bda9da
+  master: ccbgssse021-lordsmail.esl
+
+- title: Myrwatch
+  id: 879e6d46-1cb1-45c8-825c-aa04f893205b
+  master: cceejsse002-tower.esl
+
+- title: 'Nchuanthumz: Dwarven Home'
+  id: 39a05a63-9f6a-4b64-ab9f-7f66cbf80d5f
+  master: ccafdsse001-dwesanctuary.esm
+
+- title: Necromantic Grimoire
+  id: 9bbcdace-4556-4e87-b821-0c9b6f2958d0
+  master: ccvsvsse003-necroarts.esl
+
+- title: Netch Leather Armor
+  id: 06d0a4b4-b883-4cfc-b9f3-91174107eeeb
+  master: ccbgssse041-netchleather.esl
+
+- title: Nix-Hound
+  id: e28f50d2-2419-4fcc-b737-dae7babe7c42
+  master: ccbgssse035-petnhound.esl
+
+- title: Nordic Jewelry
+  id: 9c611c43-3a1f-4e15-8da5-29f65a49320d
+  master: ccedhsse001-norjewel.esl
+
+- title: Pets of Skyrim
+  id: 613113b2-b62e-48f7-be22-87d72ab6fba1
+  master: ccvsvsse002-pets.esl
+
+- title: Plague of the Dead
+  id: 5920e4db-04b9-437d-bb32-4087232f6fe9
+  master: ccbgssse003-zombies.esl
+
+- title: Rare Curios
+  id: 32e26241-9f70-4615-8ff5-142e324db539
+  master: ccbgssse037-curios.esl
+
+- title: Redguard Elite Armaments
+  id: 20c780a7-345f-4dcb-b720-b335fe18058a
+  master: ccedhsse003-redguard.esl
+
+- title: Ruin's Edge
+  id: 130f0775-5d0c-4ffc-92c5-5f320545e7e7
+  master: ccbgssse004-ruinsedge.esl
+
+- title: Saints & Seducers
+  id: c3fb4f06-72a6-4e6a-8ed5-4094c026d836
+  master: ccbgssse025-advdsgs.esm
+
+- title: Saturalia Holiday Pack
+  id: e81db1b8-2d93-4520-b156-92ac79c59ea7
+  master: ccvsvsse001-winter.esl
+
+- title: Shadowfoot Sanctum
+  id: ad186335-b2fe-4598-be87-168653cd0f94
+  master: cceejsse003-hollow.esl
+
+- title: Shadowrend
+  id: 6c56951c-fed4-47cb-9929-ecee9f73d6d6
+  master: ccbgssse018-shadowrend.esl
+
+- title: Spell Knight Armor
+  id: d568352d-b7a8-4d3a-bf17-ab0c12a60d91
+  master: ccedhsse002-splkntset.esl
+
+- title: Staff of Hasedoki
+  id: 0fd2e813-b549-4f35-b038-532b7ab93a2e
+  master: ccbgssse045-hasedoki.esl
+
+- title: Staff of Sheogorath
+  id: 8c0ba23c-4fc7-44f1-a555-38765bdc9480
+  master: ccbgssse019-staffofsheogorath.esl
+
+- title: Staves
+  id: b0cffe6c-d8ff-4e12-a911-703cc55d8ce3
+  master: ccbgssse066-staves.esl
+
+- title: Stendarr's Hammer
+  id: 1b04012d-3ec5-4a96-86f0-a1bd0120339c
+  master: ccbgssse006-stendarshammer.esl
+
+- title: Sunder & Wraithguard
+  id: ace42b6f-b504-4a13-a0fc-fcb963cfe874
+  master: ccbgssse008-wraithguard.esl
+
+- title: Survival Mode
+  id: b96289eb-f815-4354-98b9-5587b46daca0
+  master: ccqdrsse001-survivalmode.esl
+
+- title: The Cause
+  id: 8893f449-bc07-4fd7-9ad3-ea8f1f1f9904
+  master: ccbgssse067-daedinv.esm
+
+- title: The Contest
+  id: 398e6a2b-5a30-404a-a637-98b94c9095f2
+  master: ccbgssse069-contest.esl
+
+- title: The Gray Cowl Returns!
+  id: 1bc8a5b4-708e-4fc0-967f-6da1f11903ae
+  master: ccbgssse020-graycowl.esl
+
+- title: Tundra Homestead
+  id: 016105c0-50a6-4beb-851a-6d0f85c6e5f0
+  master: cceejsse001-hstead.esm
+
+- title: Umbra
+  id: 110e25d2-227a-4bfd-b538-29121a0416b4
+  master: ccbgssse016-umbra.esm
+
+- title: Vigil Enforcer Armor Set
+  id: 3da72175-3e6a-4c0c-89cf-d5b6d85184a5
+  master: ccmtysse002-ve.esl
+
+- title: Wild Horses
+  id: 8b7e5c59-429f-4fd0-abbf-238b958eaa1c
+  master: ccbgssse034-mntuni.esl
